@@ -1,6 +1,6 @@
 # Beautiful Counter — Privacy Policy
 
-Last updated: 12 November 2026
+Last updated: 30 December 2026
 
 Beautiful Counter is a tally counter and habit tracker. This policy explains what it handles and
 where your data is kept.
@@ -23,10 +23,22 @@ how you use it to the developer or anyone else.
 Beautiful Counter stores on your device only:
 
 - Your items (their names, colours and targets) and the count for each day.
-- Your settings, such as the scene, haptics and whether the volume buttons count.
+- Your settings, such as the scene, haptics, sound, the reminder and whether the volume buttons count.
 
-This data never leaves your device. Uninstalling the app removes it, subject to your device's own
+The home screen widgets read this data on your device to show your counts. The app never sends it
+anywhere. Uninstalling the app removes it, subject to your device's own
 backup settings.
+
+## Backups
+
+If you choose Back up in Settings, the app saves your items and counts to a file in the place you
+pick. If that place is a cloud drive, that service's own privacy policy applies to the file. The app
+opens a file only when you choose one with Restore.
+
+## Notifications
+
+The daily reminder is off until you turn it on. It is created on your device from your own targets
+and counts; no push service is involved.
 
 ## Volume buttons
 
